@@ -112,8 +112,9 @@ A running deployment keeps serving from verified local state when Studio, the
 network, or the licensing service is unavailable. Installed content is
 immutable, and an alias such as `latest` keeps its last-known-good resolution
 until a newer verified version is installed. The license is read locally from
-`EZCLASSIFY_LICENSE_LOCATION`. An expired license raises warnings and audit
-records. It does not stop the service.
+`EZCLASSIFY_LICENSE_LOCATION`. When a production or nonproduction license expires,
+the service keeps running and issues warnings and audit records. When an
+evaluation license expires, the service refuses operations.
 
 A new replica with no usable local state stays unready until it can establish
 one. Air-gapped sites receive a release kit with image archives and chart
