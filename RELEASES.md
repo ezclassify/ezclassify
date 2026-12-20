@@ -22,10 +22,10 @@ the corresponding version tags and changelogs.
 
 ## The applications
 
-The REST and MCP servers and Studio are commercial software. You can pull
-released images from GitHub Container Registry. Running the licensed
-applications requires a license from EzClassify. The developer servers
-use built-in demonstration Contexts and need no license.
+The REST and MCP servers and Studio are commercial software. Pull released
+images from GitHub Container Registry. The developer image serves built-in
+demonstration Contexts. You can run it locally without a License File to
+develop and test integrations under the included terms.
 
 | Application | Images under `ghcr.io/ezclassify/` | Helm chart |
 | --- | --- | --- |
