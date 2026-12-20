@@ -1,6 +1,7 @@
 # Releases and packages
 
-Install the public client libraries and schemes from the registries below.
+The first public packages, images and downloads ship with EzClassify 1.0.
+Development builds stay private.
 This repository hosts the [product releases](https://github.com/ezclassify/ezclassify/releases).
 Each release contains coordinated product release notes. Package registry
 pages list available package versions; component repositories carry
