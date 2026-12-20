@@ -21,10 +21,36 @@ the corresponding version tags and changelogs.
 
 ## The applications
 
-The REST API, the MCP server, and Studio are commercial applications,
-not libraries. They are distributed as container images and archives under their
-own license terms, obtained through EzClassify rather than from a public package
-registry. The engine is never published as a consumable library.
+The REST and MCP servers and Studio are commercial software. You can pull
+released images from GitHub Container Registry. Running the licensed
+applications requires a license from EzClassify. The developer servers
+use built-in demonstration Contexts and need no license.
+
+| Application | Images under `ghcr.io/ezclassify/` | Helm chart |
+| --- | --- | --- |
+| REST server | `rest` | `ezclassify-rest` |
+| MCP server | `mcp` | `ezclassify-mcp` |
+| Studio | `studio-api`, `studio-web`, `rest-authoring`, optional `sso` | `ezclassify-studio` |
+| Developer REST and MCP servers | `dev` | — |
+
+Pull a chart from `oci://ghcr.io/ezclassify/charts/<chart>`. Studio includes
+its API, web UI and authoring runtime in one installation.
+
+## Standalone downloads
+
+Choose your version and platform on the
+[product releases page](https://github.com/ezclassify/ezclassify/releases).
+Verify the archive against the release's `SHA256SUMS` before extracting it.
+The executables and instructions are at the archive root.
+
+| Archive | Platform | Executables |
+| --- | --- | --- |
+| `ezclassify-<version>-<platform>.tgz` | `linux-x64`, `linux-arm64` | `ezclassify-rest`, `ezclassify-mcp` |
+| `ezclassify-dev-<version>-<platform>.tgz` | `linux-x64`, `linux-arm64`, `darwin-arm64` | `ezclassify-rest-dev`, `ezclassify-mcp-dev` |
+| `ezclassify-postgres-<version>-<platform>.tgz` | `linux-x64`, `linux-arm64` | `ezclassify-postgres`, `ezclassify-postgres-dev` |
+| `ezclassify-postgres-dev-<version>-<platform>.tgz` | `darwin-arm64` | `ezclassify-postgres-dev` |
+| `ezclassify-oracle-<version>-<platform>.tgz` | `linux-x64`, `linux-arm64` | `ezclassify-oracle`, `ezclassify-oracle-dev` |
+| `ezclassify-sqlserver-<version>-<platform>.tgz` | `windows-x64` | `ezclassify-sqlserver.exe`, `ezclassify-sqlserver-dev.exe` |
 
 ## Versioning
 

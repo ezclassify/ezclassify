@@ -121,10 +121,11 @@ packages, and need no connection back to EzClassify.
 
 ## Deployment
 
-The REST API, MCP server, and Studio run as containers. Their Helm charts are
-published at `oci://ghcr.io/ezclassify/charts`: `ezclassify-api`,
-`ezclassify-mcp`, `ezclassify-studio`, `ezclassify-studio-api`, and
-`ezclassify-studio-web`. The three Studio charts matter only if you run Studio.
+The REST API, MCP server and Studio run as containers. Their Helm charts
+are `ezclassify-rest`, `ezclassify-mcp` and `ezclassify-studio` at
+`oci://ghcr.io/ezclassify/charts`. The Studio chart installs the API,
+web UI and authoring runtime together. [Releases and packages](../RELEASES.md)
+lists the images, standalone executables and supported platforms.
 
 ## Schemes are data
 
