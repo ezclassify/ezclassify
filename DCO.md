@@ -1,7 +1,6 @@
 # Developer Certificate of Origin
 
-**Pending counsel review. This page records the intended contribution process
-and is not a legal conclusion.**
+**Pending founder approval.**
 
 Contributions to this repository are accepted under the Developer Certificate of
 Origin 1.1, the same sign-off the Linux kernel and many other open source

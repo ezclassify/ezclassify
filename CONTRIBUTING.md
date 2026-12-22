@@ -24,9 +24,6 @@ needs.
 
 ## Sign your commits
 
-**Pending counsel review. This section records the intended contribution process
-and is not a legal conclusion.**
-
 Contributions are accepted under the Developer Certificate of Origin 1.1. There
 is no separate agreement to sign and nothing to send us. You certify the
 statement by adding a `Signed-off-by` line to each commit, and `git commit -s`
