@@ -20,10 +20,10 @@ Every client library and UI component here talks to an EzClassify runtime. The
 free developer runtime carries TLP 2.0, CVSS, and demo subsets of CAPCO and CUI.
 The full CAPCO and CUI schemes are licensed content.
 
-Against the `capco-demo` Context on the developer runtime, `SECRET//NOFORN`
-validates and renders as portion mark `S//NF`. The portion marks `S//NF`, `C`,
-and `U` roll up to `SECRET//NOFORN`. `SECRET//NOFORN/REL TO USA, GBR` is
-rejected, because NOFORN cannot be combined with REL TO.
+In the fictional Cedar Valley school district, a report combines a `PUBLIC`
+announcement with `CONFIDENTIAL` student notes. EzClassify calculates
+`CONFIDENTIAL` for the report and flags a `PUBLIC` banner that would leave
+the notes unprotected.
 
 [Website](https://ezclassify.com) · [Architecture](docs/architecture.md) ·
 [Packages and releases](RELEASES.md) · [Report an issue](https://github.com/ezclassify/ezclassify/issues)
@@ -67,17 +67,20 @@ The clients use the same REST contract and are tested against a shared
 conformance corpus. Policy evaluation stays in the licensed runtime.
 Applications can also call the HTTP API directly.
 
-## Commercial applications
+## Commercial software
 
-| Application | Purpose |
+One EzClassify Enterprise License covers Studio and the applications named
+in your Order. Use the same signed License File across the following products.
+
+| Product | Purpose |
 | --- | --- |
-| **REST API** | Marking and access operations for application integrations |
-| **MCP server** | Runtime operations exposed to AI agents through the Model Context Protocol |
-| **Studio** | Authoring and lifecycle management for schemes, guides, access policies, and Contexts; signed content delivery to runtimes |
+| **EzClassify Studio** | Author and publish schemes, guides, access policies and Contexts |
+| **EzClassify for Applications** | Create and validate markings, roll up documents and check access through the REST API |
+| **EzClassify for AI** | Give AI assistants access to the same rules through MCP |
+| **EzClassify for Databases** | Evaluate markings and access in PostgreSQL, Oracle and SQL Server |
 
-Deploy on your infrastructure, in a cloud environment, or in a disconnected
-network. EzClassify also maintains licensed CAPCO and CUI scheme content.
-Production use is licensed per named production system.
+Deploy on your infrastructure, in the cloud or on a disconnected network.
+The Order lists the licensed content and integrations.
 
 For pricing, an evaluation, or deployment guidance, contact
 [sales@ezclassify.com](mailto:sales@ezclassify.com). Customers who cannot post
