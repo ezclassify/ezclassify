@@ -59,7 +59,7 @@ registries.
 | [Java client](https://github.com/ezclassify/sdk-java) | `com.ezclassify:ezclassify-rest-client`; Java 17+ |
 | [.NET client](https://github.com/ezclassify/sdk-dotnet) | `EzClassify.Rest.Client`; netstandard2.0 and net8.0 |
 | [Python client](https://github.com/ezclassify/sdk-python) | `ezclassify-rest-client`; Python 3.11+ |
-| [Go client](https://github.com/ezclassify/sdk-go) | `github.com/ezclassify/sdk-go`; Go 1.26.10+ |
+| [Go client](https://github.com/ezclassify/sdk-go) | `github.com/ezclassify/sdk-go`; Go 1.26.12+ |
 | [Contracts](https://github.com/ezclassify/contracts) | Shared types, JSON Schemas, OpenAPI, schema validation, and conformance data |
 | [Community content](https://github.com/ezclassify/community-content) | `@ezclassify/schemes`: public schemes, crosswalks, and worked examples |
 
