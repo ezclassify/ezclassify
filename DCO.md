@@ -1,7 +1,5 @@
 # Developer Certificate of Origin
 
-**Pending founder approval.**
-
 Contributions to this repository are accepted under the Developer Certificate of
 Origin 1.1, the same sign-off the Linux kernel and many other open source
 projects use. There is no separate agreement to sign and nothing to send us: you
